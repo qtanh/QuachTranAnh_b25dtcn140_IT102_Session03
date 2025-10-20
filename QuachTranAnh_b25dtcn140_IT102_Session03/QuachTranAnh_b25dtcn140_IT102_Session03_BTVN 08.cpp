@@ -7,7 +7,6 @@ int main() {
 
     printf("Nhap mot so nguyen co 4 chu so : ");
     
-
     d4 = number % 10;
     number = number / 10; 
 
@@ -25,5 +24,4 @@ int main() {
 
     return 0;
 }
-
 
